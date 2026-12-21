@@ -1,0 +1,17 @@
+{
+  "files": 2477,
+  "source_players": 1578,
+  "overlap_players": 5,
+  "overlap": 27,
+  "unavailable": 10,
+  "duplicate": 0,
+  "rejected_rounds": 63,
+  "eligible": 2440,
+  "components": 101,
+  "train_matches": 2315,
+  "valid_matches": 125,
+  "train_players": 1335,
+  "valid_players": 225,
+  "train_windows": 9186,
+  "valid_windows": 484
+}

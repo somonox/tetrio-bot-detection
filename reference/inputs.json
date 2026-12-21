@@ -1,0 +1,15 @@
+{
+  "data/train_clean.csv": "b709ba3d02df46f3c41bd3ac257901383b27eb93385ff330a1c3f891c2762e91",
+  "data/valid_clean.csv": "82f2ed74783c4958eea7c8c4bd3ac2b5b224bbae771dde4bd17262939adf0a29",
+  "data/extra.csv": "138bc8b1a57e94a0dd7b3cb66d4292a215f52d26be8a42dce1396dba8175069e",
+  "data/external.csv": "98862975ec2c88a29af7177cc42262a2180247874c7841d1a22ffd9216b39e85",
+  "data/final_scores.csv": "0ebae4c3f4f42e21defec7c9c9ffdac94cd0bb5b0912600f4a7cd8dcfe155ced",
+  "data/train_windows.csv": "6591c29c75e536b4d4bd7fd22191af9530bfd0d879c0330afd5a08d19a886521",
+  "data/attention/real.npy": "6be2955dcde9fe88a3065574bc527758c086a198995e8783bd9edb8e350f310d",
+  "data/attention/real.csv": "06c797f719868cad963f209ed338ab6db429c019695bf13e9bbdfdd2fa66e291",
+  "data/attention/engines.csv": "edd949ff5113dcf2a5227d2e842d693889e31e353a55c4587e196e8cbc962592",
+  "data/attention/engines.npy": "c62c7783a6e5f5e31b31961f38fd92437bfd8ad3153f5607b1f33d11f0c35850",
+  "data/attention/features.json": "3f1b36eaec4b52ccf1a18fd00ba7c11a57667878c95793c37a961e32386b7084",
+  "data/pretrain/train.npy": "668a650d1620317fc538219d67031a40ac20d9a5ed2fb22d21566f7f6a24a943",
+  "data/pretrain/valid.npy": "ad97b7849cbe9e26f77369e830677ed0535c1ef88c6cb8ffa6b534fa24bc2869"
+}

@@ -1,0 +1,128 @@
+{
+  "valid": {
+    "LR": {
+      "tp": 250,
+      "fp": 1,
+      "tn": 249,
+      "fn": 0,
+      "hits": 20,
+      "wins": 62500,
+      "ties": 0,
+      "boundary_ties": 1
+    },
+    "Tree": {
+      "tp": 250,
+      "fp": 1,
+      "tn": 249,
+      "fn": 0,
+      "hits": 20,
+      "wins": 62250,
+      "ties": 250,
+      "boundary_ties": 251
+    },
+    "RF": {
+      "tp": 250,
+      "fp": 1,
+      "tn": 249,
+      "fn": 0,
+      "hits": 20,
+      "wins": 62500,
+      "ties": 0,
+      "boundary_ties": 236
+    },
+    "SVM": {
+      "tp": 250,
+      "fp": 0,
+      "tn": 250,
+      "fn": 0,
+      "hits": 20,
+      "wins": 62500,
+      "ties": 0,
+      "boundary_ties": 1
+    },
+    "Rule": {
+      "tp": 14,
+      "fp": 214,
+      "tn": 36,
+      "fn": 236,
+      "hits": 1,
+      "wins": 5268,
+      "ties": 0,
+      "boundary_ties": 1
+    },
+    "None": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 250,
+      "fn": 250,
+      "hits": 0,
+      "wins": 0,
+      "ties": 62500,
+      "boundary_ties": 0
+    }
+  },
+  "transfer": {
+    "LR": {
+      "tp": 128,
+      "fp": 1,
+      "tn": 394,
+      "fn": 3,
+      "hits": 20,
+      "wins": 51583,
+      "ties": 0,
+      "boundary_ties": 1
+    },
+    "Tree": {
+      "tp": 131,
+      "fp": 1,
+      "tn": 394,
+      "fn": 0,
+      "hits": 20,
+      "wins": 51614,
+      "ties": 131,
+      "boundary_ties": 132
+    },
+    "RF": {
+      "tp": 131,
+      "fp": 1,
+      "tn": 394,
+      "fn": 0,
+      "hits": 20,
+      "wins": 51745,
+      "ties": 0,
+      "boundary_ties": 91
+    },
+    "SVM": {
+      "tp": 21,
+      "fp": 0,
+      "tn": 395,
+      "fn": 110,
+      "hits": 20,
+      "wins": 51745,
+      "ties": 0,
+      "boundary_ties": 1
+    },
+    "Rule": {
+      "tp": 0,
+      "fp": 327,
+      "tn": 68,
+      "fn": 131,
+      "hits": 0,
+      "wins": 1047,
+      "ties": 0,
+      "boundary_ties": 1
+    }
+  },
+  "final": {
+    "score": {
+      "tp": 377,
+      "fp": 0,
+      "tn": 377,
+      "fn": 0,
+      "hits": 20,
+      "wins": 142129,
+      "ties": 0,
+      "boundary_ties": 290
+    }
+  }
+}

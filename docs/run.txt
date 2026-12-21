@@ -1,0 +1,26 @@
+실행 study.py
+실행 check.py
+실행 verify_final.py
+분할 및 두 오판 사례 확인
+실행 augment.py
+실행 check_augmentation.py
+실행 github/lobo.py
+실행 pretrain/reproduce.py
+학습 장치 mps
+일치 scoreboard.csv (6행)
+일치 results/ablation.csv (24행)
+일치 results/depth.csv (11행)
+일치 results/depth_board.csv (11행)
+일치 results/importance.csv (48행)
+일치 results/thresholds.csv (20행)
+일치 results/train_medians.csv (12행)
+일치 results/transfer.csv (33행)
+일치 results/augmentation/scoreboard.csv (8행)
+일치 results/augmentation/cross_validation.csv (8행)
+일치 results/lobo/scoreboard.csv (24행)
+일치 results/pretrain/forecast37.csv (9행)
+일치 results/pretrain/scoreboard.csv (4행)
+그림 5개 생성, PNG 파일 일치 5/5 (글꼴 및 백엔드 의존)
+{'mode': 'full', 'tables': 13, 'rows': 218, 'identical_png': 5, 'final': 'saved scores only', 'status': 'PASS'}
+DOCX 표 5개 일치
+DOCX 내장 그림 5개 일치

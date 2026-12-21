@@ -1,0 +1,21 @@
+{
+  "model": "RF",
+  "groups": 5,
+  "games": 55,
+  "n": 754,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "auc": 1.0,
+  "tn": 377,
+  "fp": 0,
+  "fn": 0,
+  "tp": 377,
+  "hits": 20,
+  "p20": 1.0,
+  "lift": 2.0,
+  "boundary_ties": 290,
+  "accounts": 2,
+  "matches": 13,
+  "threshold": 0.0
+}
